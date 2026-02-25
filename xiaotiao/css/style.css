@@ -1,0 +1,849 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', 'SimSun', serif;
+    line-height: 1.6;
+    color: #5d4037;
+    background-color: #f8f3ea;
+    background-image: linear-gradient(rgba(245, 240, 230, 0.8), rgba(245, 240, 230, 0.9)), url('data:image/svg+xml,%3Csvg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M10 20c3 0 6-1 6-4s-3-4-6-4-6 1-6 4 3 4 6 4zm48 35c3 0 6-1 6-4s-3-4-6-4-6 1-6 4 3 4 6 4zm-43-10c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zm63 25c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zM34 85c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zm56-65c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zM12 80c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zm28-60c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zm23-5c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zm-6 55c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zm29 15c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zM32 60c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zm57-10c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zm-9-15c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zM60 85c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zM35 35c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2zM12 55c1.5 0 3-0.5 3-2s-1.5-2-3-2-3 0.5-3 2 1.5 2 3 2z" fill="%23d4b996" fill-opacity="0.15" fill-rule="evenodd"/%3E%3C/svg%3E');
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/* 中国传统装饰元素 */
+.decorative-border {
+    position: relative;
+}
+
+.decorative-border::before,
+.decorative-border::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-image: url('data:image/svg+xml,%3Csvg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M50 0C22.4 0 0 22.4 0 50s22.4 50 50 50 50-22.4 50-50S77.6 0 50 0zm0 90c-22.1 0-40-17.9-40-40s17.9-40 40-40 40 17.9 40 40-17.9 40-40 40zm20-60c0 5.5-4.5 10-10 10s-10-4.5-10-10 4.5-10 10-10 10 4.5 10 10zm-40 0c0 5.5-4.5 10-10 10s-10-4.5-10-10 4.5-10 10-10 10 4.5 10 10zm30 30c0 5.5-4.5 10-10 10s-10-4.5-10-10 4.5-10 10-10 10 4.5 10 10zm-40 0c0 5.5-4.5 10-10 10s-10-4.5-10-10 4.5-10 10-10 10 4.5 10 10z" fill="%238B4513" fill-opacity="0.2"/%3E%3C/svg%3E');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.5;
+}
+
+.decorative-border::before {
+    top: -20px;
+    left: -20px;
+}
+
+.decorative-border::after {
+    bottom: -20px;
+    right: -20px;
+    transform: rotate(180deg);
+}
+
+/* 容器样式 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 头部样式 */
+header {
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    border-bottom: 5px solid #D2B48C;
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(255,255,255,0.1) 0%, transparent 50%),
+        url('data:image/svg+xml,%3Csvg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M15 15H10V10H15V15ZM70 15H65V10H70V15ZM15 70H10V65H15V70ZM70 70H65V65H70V70ZM35 35H30V30H35V35ZM45 35H40V30H45V35ZM35 45H30V40H35V45ZM45 45H40V40H45V45ZM25 25H20V20H25V25ZM55 25H50V20H55V25ZM25 55H20V50H25V55ZM55 55H50V50H55V55Z" fill="%23ffffff" fill-opacity="0.08"/%3E%3C/svg%3E');
+    z-index: 0;
+}
+
+header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #D2B48C, transparent);
+    z-index: 1;
+}
+
+header .container {
+    position: relative;
+    z-index: 1;
+}
+
+header h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+    font-family: 'SimSun', serif;
+    letter-spacing: 3px;
+    position: relative;
+    display: inline-block;
+}
+
+header h1::before,
+header h1::after {
+    content: '❂';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #D2B48C;
+    font-size: 0.8em;
+    opacity: 0.8;
+}
+
+header h1::before {
+    left: -50px;
+}
+
+header h1::after {
+    right: -50px;
+}
+
+header p {
+    font-size: 1.4em;
+    opacity: 0.95;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+    font-family: 'SimSun', serif;
+    letter-spacing: 1px;
+}
+
+/* 导航样式 */
+nav {
+    background: linear-gradient(90deg, #A0522D 0%, #8B4513 100%);
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+    border-bottom: 3px solid #D2B48C;
+    position: relative;
+}
+
+nav::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #D2B48C, transparent);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    font-family: 'SimSun', serif;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(210, 180, 140, 0.3);
+}
+
+nav ul li a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+    transition: left 0.5s ease;
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #D2B48C, transparent);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255,255,255,0.2);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    border-color: #D2B48C;
+}
+
+nav ul li a:hover::before {
+    left: 100%;
+}
+
+nav ul li a:hover::after {
+    transform: scaleX(1);
+}
+
+/* 主要内容样式 */
+main {
+    margin: 40px 0;
+}
+
+section {
+    background-color: white;
+    padding: 45px;
+    margin-bottom: 45px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    border: 2px solid #D2B48C;
+    position: relative;
+    overflow: hidden;
+    background-image: linear-gradient(135deg, rgba(245, 240, 230, 0.1) 0%, rgba(255, 255, 255, 0.9) 100%);
+}
+
+section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: linear-gradient(90deg, #8B4513, #D2B48C, #8B4513);
+}
+
+section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100px;
+    height: 100px;
+    background-image: url('data:image/svg+xml,%3Csvg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M50 0C22.4 0 0 22.4 0 50s22.4 50 50 50 50-22.4 50-50S77.6 0 50 0zm0 90c-22.1 0-40-17.9-40-40s17.9-40 40-40 40 17.9 40 40-17.9 40-40 40zm0-80c-16.6 0-30 13.4-30 30s13.4 30 30 30 30-13.4 30-30-13.4-30-30-30zm0 60c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20z" fill="%238B4513" fill-opacity="0.05"/%3E%3C/svg%3E');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+section .container {
+    position: relative;
+    z-index: 1;
+}
+
+section h2 {
+    color: #8B4513;
+    font-size: 2.4em;
+    margin-bottom: 30px;
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #D2B48C;
+    font-family: 'SimSun', serif;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #8B4513, transparent);
+}
+
+section h3 {
+    color: #A0522D;
+    font-size: 1.8em;
+    margin: 30px 0 20px;
+    font-family: 'SimSun', serif;
+    position: relative;
+    padding-left: 30px;
+}
+
+section h3::before {
+    content: '❖';
+    position: absolute;
+    left: 0;
+    color: #8B4513;
+    font-size: 1.2em;
+}
+
+section p {
+    margin-bottom: 20px;
+    line-height: 1.9;
+    text-align: justify;
+    font-size: 1.05em;
+    color: #5d4037;
+}
+
+section ul {
+    margin-left: 40px;
+    margin-bottom: 25px;
+}
+
+section ul li {
+    margin-bottom: 12px;
+    position: relative;
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+section ul li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: #8B4513;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* 卡片样式 */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    margin: 50px 0;
+}
+
+.card {
+    background: linear-gradient(135deg, #f9f3e9 0%, #f5f0e6 100%);
+    border-radius: 15px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    transition: all 0.4s ease;
+    border: 2px solid #D2B48C;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, #8B4513, #D2B48C, #8B4513);
+}
+
+.card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 80px;
+    height: 80px;
+    background-image: url('data:image/svg+xml,%3Csvg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M40 0C17.9 0 0 17.9 0 40s17.9 40 40 40 40-17.9 40-40S62.1 0 40 0zm0 70c-16.6 0-30-13.4-30-30s13.4-30 30-30 30 13.4 30 30-13.4 30-30 30zm10-40c0 5.5-4.5 10-10 10s-10-4.5-10-10 4.5-10 10-10 10 4.5 10 10zm-20-10c0 5.5-4.5 10-10 10s-10-4.5-10-10 4.5-10 10-10 10 4.5 10 10z" fill="%238B4513" fill-opacity="0.08"/%3E%3C/svg%3E');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+    border-color: #8B4513;
+}
+
+.card:hover::after {
+    opacity: 0.5;
+    transform: scale(1.2);
+    transition: all 0.4s ease;
+}
+
+.card h3 {
+    color: #8B4513;
+    margin-bottom: 25px;
+    font-family: 'SimSun', serif;
+    font-size: 1.6em;
+    position: relative;
+    z-index: 1;
+}
+
+.card p {
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+    font-size: 1.05em;
+}
+
+.card a {
+    display: inline-block;
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    font-family: 'SimSun', serif;
+    font-weight: bold;
+    box-shadow: 0 3px 12px rgba(139, 69, 19, 0.35);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    border: 1px solid rgba(210, 180, 140, 0.3);
+}
+
+.card a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.card a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #D2B48C, transparent);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.card a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(139, 69, 19, 0.45);
+    border-color: #D2B48C;
+}
+
+.card a:hover::before {
+    left: 100%;
+}
+
+.card a:hover::after {
+    transform: scaleX(1);
+}
+
+/* 人物卡片样式 */
+.person-card {
+    text-align: left;
+    background: linear-gradient(135deg, #f9f3e9 0%, #f5f0e6 100%);
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    border: 2px solid #D2B48C;
+    margin-bottom: 35px;
+    position: relative;
+    overflow: hidden;
+}
+
+.person-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, #8B4513, #D2B48C, #8B4513);
+}
+
+.person-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 80px;
+    height: 80px;
+    background-image: url('data:image/svg+xml,%3Csvg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M40 0C17.9 0 0 17.9 0 40s17.9 40 40 40 40-17.9 40-40S62.1 0 40 0zm0 70c-16.6 0-30-13.4-30-30s13.4-30 30-30 30 13.4 30 30-13.4 30-30 30zm0-10c-11 0-20-9-20-20s9-20 20-20 20 9 20 20-9 20-20 20z" fill="%238B4513" fill-opacity="0.08"/%3E%3C/svg%3E');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.person-card h3 {
+    text-align: center;
+    color: #8B4513;
+    margin-bottom: 25px;
+    font-family: 'SimSun', serif;
+    font-size: 2em;
+    position: relative;
+    z-index: 1;
+}
+
+.person-card .identity {
+    font-weight: bold;
+    color: #A0522D;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    text-align: center;
+    border-bottom: 1px solid #D2B48C;
+    padding-bottom: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+/* 地图样式 */
+.map-container {
+    position: relative;
+    width: 100%;
+    height: 650px;
+    margin: 50px 0;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+    border: 4px solid #D2B48C;
+    background: linear-gradient(135deg, #f9f3e9 0%, #f5f0e6 100%);
+    position: relative;
+}
+
+.map-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('data:image/svg+xml,%3Csvg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M10 10h10v10H10V10zm20 20h10v10H30V30zm20 20h10v10H50V50zm20 20h10v10H70V70zm0-80h10v10H70V10zm-20 20h10v10H50V30zm-20 20h10v10H30V50zm-20 20h10v10H10V70z" fill="%238B4513" fill-opacity="0.05"/%3E%3C/svg%3E');
+    z-index: 0;
+    opacity: 0.3;
+}
+
+.map-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    z-index: 1;
+}
+
+.map-point {
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    background: radial-gradient(circle, #8B4513 0%, #A0522D 70%, #D2B48C 100%);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    border: 2px solid white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.4);
+    z-index: 2;
+}
+
+.map-point::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 14px;
+    height: 14px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+
+.map-point:hover {
+    transform: scale(1.4);
+    box-shadow: 0 6px 16px rgba(139, 69, 19, 0.6);
+}
+
+.map-point::after {
+    content: attr(data-name);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    white-space: nowrap;
+    margin-bottom: 12px;
+    font-size: 14px;
+    opacity: 0;
+    transition: all 0.4s ease;
+    font-family: 'SimSun', serif;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+    border: 1px solid rgba(210, 180, 140, 0.3);
+    z-index: 3;
+}
+
+.map-point:hover::after {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-8px);
+}
+
+/* 地图路径效果 */
+.map-path {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* 按钮样式 */
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.4s ease;
+    margin: 10px;
+    font-family: 'SimSun', serif;
+    font-weight: bold;
+    box-shadow: 0 3px 12px rgba(139, 69, 19, 0.35);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(210, 180, 140, 0.3);
+    cursor: pointer;
+    font-size: 1.05em;
+    letter-spacing: 1px;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.6s ease;
+}
+
+.btn::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #D2B48C, transparent);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 16px rgba(139, 69, 19, 0.45);
+    border-color: #D2B48C;
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+.btn:hover::after {
+    transform: scaleX(1);
+}
+
+.btn-back {
+    background: linear-gradient(135deg, #6B8E23 0%, #8FBC8F 100%);
+    box-shadow: 0 3px 12px rgba(107, 142, 35, 0.35);
+    border-color: rgba(143, 188, 143, 0.3);
+}
+
+.btn-back::after {
+    background: linear-gradient(90deg, transparent, #8FBC8F, transparent);
+}
+
+.btn-back:hover {
+    box-shadow: 0 5px 16px rgba(107, 142, 35, 0.45);
+    border-color: #8FBC8F;
+}
+
+/* 底部样式 */
+footer {
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    color: white;
+    text-align: center;
+    padding: 50px 0;
+    margin-top: 70px;
+    border-top: 5px solid #D2B48C;
+    position: relative;
+    overflow: hidden;
+}
+
+footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(255,255,255,0.1) 0%, transparent 50%),
+        url('data:image/svg+xml,%3Csvg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M15 15H10V10H15V15ZM70 15H65V10H70V15ZM15 70H10V65H15V70ZM70 70H65V65H70V70ZM35 35H30V30H35V35ZM45 35H40V30H45V35ZM35 45H30V40H35V45ZM45 45H40V40H45V45ZM25 25H20V20H25V25ZM55 25H50V20H55V25ZM25 55H20V50H25V55ZM55 55H50V50H55V55Z" fill="%23ffffff" fill-opacity="0.08"/%3E%3C/svg%3E');
+    z-index: 0;
+}
+
+footer::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #D2B48C, transparent);
+    z-index: 1;
+}
+
+footer .container {
+    position: relative;
+    z-index: 1;
+}
+
+footer p {
+    margin: 12px 0;
+    font-family: 'SimSun', serif;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+    position: relative;
+}
+
+footer p:first-child {
+    font-size: 1.4em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+footer p:first-child::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #D2B48C, transparent);
+}
+
+footer p:last-child {
+    margin-top: 25px;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    section {
+        padding: 25px;
+    }
+    
+    section h2 {
+        font-size: 1.8em;
+    }
+    
+    section h3 {
+        font-size: 1.4em;
+    }
+    
+    .card-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .card {
+        padding: 30px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    
+    nav ul li a {
+        padding: 10px 20px;
+    }
+    
+    .map-container {
+        height: 350px;
+    }
+    
+    .map-point {
+        width: 24px;
+        height: 24px;
+    }
+    
+    header h1 {
+        font-size: 2.5em;
+    }
+    
+    header h1::before,
+    header h1::after {
+        display: none;
+    }
+    
+    footer p:first-child {
+        font-size: 1.2em;
+    }
+}
+
+@media (max-width: 480px) {
+    section h2 {
+        font-size: 1.6em;
+    }
+    
+    section h3 {
+        font-size: 1.2em;
+    }
+    
+    .card {
+        padding: 25px;
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+    
+    header p {
+        font-size: 1.1em;
+    }
+    
+    .map-container {
+        height: 280px;
+    }
+}
